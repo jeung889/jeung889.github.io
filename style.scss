@@ -121,8 +121,8 @@ img {
 }
 
 ::selection {
-  color: $black;
-  background: $lightGray;
+  background-color: rgba(0, 123, 255, 0.25);
+  color: inherit;                            
 }
 
 .clearfix:before,
